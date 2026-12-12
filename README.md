@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="data/assets/logo.png" alt="VisionTrack AI Logo" width="260" />
-</p># VisionTrack AI
+  <img src="assets/logo.png" alt="VisionTrack AI Logo" width="260" />
+</p>
 
 Real-time object detection and tracking system built with **Python**, **OpenCV**, and **Ultralytics YOLOv8**.
 
