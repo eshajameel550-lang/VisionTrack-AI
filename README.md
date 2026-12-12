@@ -1,4 +1,6 @@
-# VisionTrack AI
+<p align="center">
+  <img src="data/assets/logo.png" alt="VisionTrack AI Logo" width="260" />
+</p># VisionTrack AI
 
 Real-time object detection and tracking system built with **Python**, **OpenCV**, and **Ultralytics YOLOv8**.
 
